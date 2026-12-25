@@ -17,80 +17,19 @@ A fun and educational Snake game to learn Chinese characters and their English t
 ## Prerequisites
 
 Before you begin, make sure you have the following installed:
-- [Node.js](https://nodejs.org/) (version 14 or higher)
+- [Node.js](https://nodejs.org/) 20.19 or higher (required by Vite 7)
 - npm (comes with Node.js)
 
-## Installation
+## Getting Started
 
-### 1. Clone or Download the Project
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/JoakoFernandez/chinese-snake-game.git
 cd chinese-snake-game
-```
-
-Or download and extract the ZIP file.
-
-### 2. Install Dependencies
-```bash
 npm install
-```
-
-### 3. Install Tailwind CSS and Related Packages
-```bash
-npm install -D tailwindcss@3.4.1 postcss autoprefixer
-```
-
-### 4. Configure Tailwind
-
-Create `tailwind.config.js` in the root directory:
-```js
-/** @type {import('tailwindcss').Config} */
-export default {
-  content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
-  ],
-  theme: {
-    extend: {},
-  },
-  plugins: [],
-}
-```
-
-Create `postcss.config.js` in the root directory:
-```js
-export default {
-  plugins: {
-    tailwindcss: {},
-    autoprefixer: {},
-  },
-}
-```
-
-### 5. Update CSS
-
-Edit `src/index.css` and replace all content with:
-```css
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-```
-
-### 6. Add Background Image (Optional)
-
-Place your background image in the `public` folder:
-```
-public/background.jpg
-```
-
-If you don't have a background image, the game will use a default color.
-
-### 7. Run the Development Server
-```bash
 npm run dev
 ```
 
-The game will open at `http://localhost:5173`
+The game opens at `http://localhost:5173`. Tailwind CSS is already configured, so there are no extra setup steps.
 
 ## How to Play
 
@@ -178,7 +117,7 @@ The game includes 100+ common Chinese words covering topics like:
 
 ## Technologies Used
 
-- **React 18**: UI framework
+- **React 19**: UI framework
 - **Vite**: Build tool and dev server
 - **Tailwind CSS**: Styling
 - **JavaScript**: Game logic
